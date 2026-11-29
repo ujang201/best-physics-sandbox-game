@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleyard — Physics Sandbox</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #1c2733; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #wrap { width: 960px; max-width: 100vw; margin: 0 auto; padding: 10px 10px 14px; }
+  header { display: flex; align-items: baseline; gap: 12px; padding: 2px 4px 8px; }
+  header h1 { margin: 0; color: #ffd94a; font-size: 24px; letter-spacing: 1px; }
+  header p { margin: 0; color: #bcd8ef; font-size: 13px; }
+  #toolbar { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; background: #24344a; border-radius: 10px; margin-bottom: 8px; }
+  #toolbar button { border: 1px solid #4a6076; background: #31465e; color: #e8f4ff; border-radius: 7px; padding: 7px 10px; font-size: 13px; cursor: pointer; }
+  #toolbar button:hover { background: #3d5a78; }
+  #toolbar button.active { background: #ffd94a; color: #2a2113; border-color: #ffd94a; font-weight: 700; }
+  #toolbar button.action { background: #1e5c3a; border-color: #2e7d4f; }
+  #toolbar button.action:hover { background: #267349; }
+  #game { display: block; width: 960px; max-width: 100%; height: auto; background: #7ec8f7; border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,0.4); touch-action: none; cursor: crosshair; }
+  #help { color: #9fb8cc; font-size: 12.5px; line-height: 1.5; padding: 8px 4px 0; }
+  #help b { color: #d8ecff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>TUMBLEYARD</h1>
+    <p>A physics sandbox — build it, break it, topple it.</p>
+  </header>
+  <div id="toolbar"></div>
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help">
+    <b>How to play:</b> pick a tool, then click (or drag for planks) on the yard to build.
+    Balls roll, boxes stack, glass shatters, balloons float, bombs boom and gravity wells pull everything in.
+    Catch the <b>star</b> for +250. In <b>Challenge</b> mode, knock every ★ tower block off the ledge with 3 bombs (gravity stays locked down there).
+    Keys: <b>1–9</b> tools · <b>G</b> flip gravity · <b>P</b> pause · <b>R</b> restart · <b>M</b> mute · <b>Esc</b> title.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
